@@ -1,9 +1,11 @@
 {
   "version": "1.0.44",
   "minNative": 4,
-  "url": "https://raw.githubusercontent.com/swagdon1021/tutorshelf-updates/main/tutorshelf-web-1.0.44.zip",
+  "build": 44,
+  "url": "https://raw.githubusercontent.com/swagdon1021/TuitionBench/main/tutorshelf-web-1.0.44.zip",
   "sha256": "6e0e0dfaf1c94ee458220f847995b0968317662cf7e18a28c5e232249be84fce",
   "notes": "Tap sound is now a setting, off by default.",
   "size": 13373755,
-  "sig": "IhKm8SmJeodD3U/2/xQkL15YA1e7Ve5/yCi4oJUpHTPHP4g+Xn1PX8vsneBUMXLGY/JKBI9nsCt/H3IYlZHFDA=="
+  "sig": "7jS+fLpZ0Yf5lHxb42Wkfz9imfAlKF4h8zVE0AK5IF1LEmwoY6GEZfMoHqmaYHDOcMZTMZ9Cm6NEmFQpU93CCg==",
+  "sig2": "+alOd99QPmuKBBjAui/BVXHGiqrJcGjBUavP3As9ZkZDAXa6naDIHFVr7dRIcI78cZC7bQ1HohJ5IfiR0h0VAA=="
 }
