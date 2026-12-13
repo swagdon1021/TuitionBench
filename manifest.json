@@ -1,11 +1,11 @@
 {
-  "version": "1.0.44",
-  "minNative": 4,
-  "build": 44,
-  "url": "https://raw.githubusercontent.com/swagdon1021/TuitionBench/main/tutorshelf-web-1.0.44.zip",
-  "sha256": "6e0e0dfaf1c94ee458220f847995b0968317662cf7e18a28c5e232249be84fce",
-  "notes": "Tap sound is now a setting, off by default.",
-  "size": 13373755,
-  "sig": "7jS+fLpZ0Yf5lHxb42Wkfz9imfAlKF4h8zVE0AK5IF1LEmwoY6GEZfMoHqmaYHDOcMZTMZ9Cm6NEmFQpU93CCg==",
-  "sig2": "+alOd99QPmuKBBjAui/BVXHGiqrJcGjBUavP3As9ZkZDAXa6naDIHFVr7dRIcI78cZC7bQ1HohJ5IfiR0h0VAA=="
+  "version": "1.0.45",
+  "minNative": 3,
+  "build": 45,
+  "url": "https://raw.githubusercontent.com/swagdon1021/TuitionBench/main/tutorshelf-web-1.0.45.zip",
+  "sha256": "6dc532c9dee773264d95f2099452ae3f65dcd55bfd56cc3ff487e97ec3fe4bda",
+  "notes": "Class time saves without a fee, and a claimed student lands on their centre. Class time, attendance and the student home were checked in a browser harness. Check the claim and rating on your phone.",
+  "size": 13494995,
+  "sig": "RuZib4b5lYjr6aqhlRz20MViWbMjSPGOg7XtfrYi98+8DSTj306JusAGug/BWnnKzcwdJrnhCZXxYGQ126HACA==",
+  "sig2": "WM69GKyjXtSEY7v6Ss2QVCwdEyGAImZhc0IblBnazqe42IZnWSbCCv/reTBDe5J0G4063OsHGPgkSv3ma8nhAg=="
 }
