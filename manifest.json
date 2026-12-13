@@ -1,11 +1,11 @@
 {
-  "version": "1.0.49",
+  "version": "1.0.50",
   "minNative": 3,
-  "build": 59,
-  "url": "https://raw.githubusercontent.com/swagdon1021/TuitionBench/main/tutorshelf-web-1.0.49.zip",
-  "sha256": "0e0f896276948becfb3f1ba9c3b40b30c9e40ddd8ce497eb6876106bc791885d",
-  "notes": "Class reminders now arrive for your sir's classes too, and Settings shows whether reminders are on and when the next one is. Update, then reopen once.",
-  "size": 13521347,
-  "sig": "0X9Fke22I6yN7HWVMWcHrtsQvHFTvzkwYny6LWNeE7SpAVV+dSU+0GmJ9b6CGqpibUiBP/FDCbAMlmmleXNdCA==",
-  "sig2": "CHMUOdI5tCxAmAYUSRC3/VyIVd1hpZCWvaPLBq4JoqJPbXyUlmBeHd7WRiCNVbzZla8LEJhIP/XcxakIbTl4CA=="
+  "build": 60,
+  "url": "https://raw.githubusercontent.com/swagdon1021/TuitionBench/main/tutorshelf-web-1.0.50.zip",
+  "sha256": "3ede5b8c76b7b8b8a8f84470207b4b3513eea371307f49d19544f9577a46950c",
+  "notes": "A line on the home screen now says when notifications are off, with one tap to turn them on. Update, then reopen once.",
+  "size": 13521667,
+  "sig": "GBZVR9h58XQ2p4L3E4k/LX8oupUD3m0vCVsfkeo4NfPel2yTNVVt3cBya/6/DWzZWV0bbsIpZwU5HjDLFunUDg==",
+  "sig2": "RQXRx7AtGIVBx2E/kFLDLuy4e+Dbfh0Q4FXCb0ie4C5OqZlFgQbJI94qIikdfhd+2E3HprVXB/j7yW60LYAVCQ=="
 }
