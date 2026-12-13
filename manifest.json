@@ -1,11 +1,11 @@
 {
-  "version": "1.0.47",
+  "version": "1.0.48",
   "minNative": 3,
-  "build": 56,
-  "url": "https://raw.githubusercontent.com/swagdon1021/TuitionBench/main/tutorshelf-web-1.0.47.zip",
-  "sha256": "4132da6f9ddbb189120c41d290c5a0371a49b1d2d06ed5fcee9ee1725aec6280",
-  "notes": "Verified badge for teachers, a code your head teacher scans to check a document, notices that reach the right person, and a smoother app. Update, then reopen once.",
-  "size": 13521405,
-  "sig": "xh9aMwflo65s/oyOL9ta/9YigvVFpbqpKWTerHJVyhC5c2UN0Nqb32hkLf1XJprE72IwhfxfThG3AvrSyMa2Ag==",
-  "sig2": "xNCrUGr2chc04BN3V7YWyZn8bJDreItjOypLAQeymPQReHBTZJynguat92I1SflKkSEHKrkNTHSB5H7SiLQsBQ=="
+  "build": 58,
+  "url": "https://raw.githubusercontent.com/swagdon1021/TuitionBench/main/tutorshelf-web-1.0.48.zip",
+  "sha256": "c398cc6048ff148bd4403b1acf77424875aaff2c2105ddf0e9d9e615d4ae8279",
+  "notes": "The verified mark now shows on the class page, the student home and in center search. Update, then reopen once.",
+  "size": 13524111,
+  "sig": "NeUm0lTMXXobudZ7N0h3bCWhBOChJGllU7hvPP3oydxqz9Pc9BRFDuzBKEyd6HljE/7O7EInn5ezRvXeLyUnDw==",
+  "sig2": "SH5O0Rf+K7he8T/FF6RxSBBCY3xJOikDpBJEqSD9/9H0WKqLVQZGS8GDC5MVVqGlDC8UT9m3uA3CyzuBWe0kAA=="
 }
