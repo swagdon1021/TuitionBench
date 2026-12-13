@@ -1,11 +1,11 @@
 {
   "version": "1.0.45",
   "minNative": 3,
-  "build": 45,
+  "build": 54,
   "url": "https://raw.githubusercontent.com/swagdon1021/TuitionBench/main/tutorshelf-web-1.0.45.zip",
   "sha256": "6dc532c9dee773264d95f2099452ae3f65dcd55bfd56cc3ff487e97ec3fe4bda",
   "notes": "Class time saves without a fee, and a claimed student lands on their centre. Class time, attendance and the student home were checked in a browser harness. Check the claim and rating on your phone.",
   "size": 13494995,
   "sig": "RuZib4b5lYjr6aqhlRz20MViWbMjSPGOg7XtfrYi98+8DSTj306JusAGug/BWnnKzcwdJrnhCZXxYGQ126HACA==",
-  "sig2": "WM69GKyjXtSEY7v6Ss2QVCwdEyGAImZhc0IblBnazqe42IZnWSbCCv/reTBDe5J0G4063OsHGPgkSv3ma8nhAg=="
+  "sig2": "1LgkP4s61fDqow0wse4ZYRJ9yR5ecwCbv+cF3MreSlAf4E2/ON9nK2pM69U4fIkL89SjYu3SL3jnok1E5WQiDQ=="
 }
