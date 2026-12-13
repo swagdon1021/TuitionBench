@@ -1,11 +1,11 @@
 {
-  "version": "1.0.46",
+  "version": "1.0.47",
   "minNative": 3,
-  "build": 55,
-  "url": "https://raw.githubusercontent.com/swagdon1021/TuitionBench/main/tutorshelf-web-1.0.46.zip",
-  "sha256": "8caea57d8e5b768c0e341475bba1c8c4ce31fff8062a41d23ed417c09d9fd201",
-  "notes": "Fixes the update loop that kept offering the same version, and shows the web version you are running in Settings. Also carries the class-time and claim fixes. Reopen the app once after updating.",
-  "size": 13495105,
-  "sig": "W4j0FgawoA+UjCGBZ1uw9hJuIdQ024z8aTKvBNnuWhvtxYnHi4BJRebWw2ZaQqiID16vpjWpfEd4yWrqhid1Bw==",
-  "sig2": "6P2nqOuS+CUKUSSsEJH3neoJussm3mBeZp4M/LhYnOKkrv+4IL8O5IAJkBy9Mgo4w/wiCv/fhFrXhkaTijjwDA=="
+  "build": 56,
+  "url": "https://raw.githubusercontent.com/swagdon1021/TuitionBench/main/tutorshelf-web-1.0.47.zip",
+  "sha256": "4132da6f9ddbb189120c41d290c5a0371a49b1d2d06ed5fcee9ee1725aec6280",
+  "notes": "Verified badge for teachers, a code your head teacher scans to check a document, notices that reach the right person, and a smoother app. Update, then reopen once.",
+  "size": 13521405,
+  "sig": "xh9aMwflo65s/oyOL9ta/9YigvVFpbqpKWTerHJVyhC5c2UN0Nqb32hkLf1XJprE72IwhfxfThG3AvrSyMa2Ag==",
+  "sig2": "xNCrUGr2chc04BN3V7YWyZn8bJDreItjOypLAQeymPQReHBTZJynguat92I1SflKkSEHKrkNTHSB5H7SiLQsBQ=="
 }
