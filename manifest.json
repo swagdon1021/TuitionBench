@@ -1,11 +1,11 @@
 {
-  "version": "1.0.51",
+  "version": "1.0.52",
   "minNative": 3,
-  "build": 62,
-  "url": "https://raw.githubusercontent.com/swagdon1021/TuitionBench/main/tutorshelf-web-1.0.51.zip",
+  "build": 63,
+  "url": "https://raw.githubusercontent.com/swagdon1021/TuitionBench/main/tutorshelf-web-1.0.52.zip",
   "sha256": "ae1521e3ec01940e701309e5665918038a7d73364fc441654c3eb5db521c3d0b",
-  "notes": "Batch chat with unread counts, teachers assigned to their own classes, a review queue for documents, and a reminder fix. Update, then reopen once.",
+  "notes": "A new screen explains why a message can be late, with the exact switches for Vivo, Xiaomi, Samsung, Realme, Oppo and other Android phones. Update, then reopen once.",
   "size": 13525867,
-  "sig": "B/UbatZaRVAyjXfx7G02cAQkWQfnHHLTgRn3z1pjB9EY0dKhcQWkM64LsPP/cuR7GI4PZRIPHZkSiWoF4EpuBA==",
-  "sig2": "nSRPH9cLmn86GgAv90fHfsXH/wgtHZ469FTM4Di9spR0pj+aqlz3WTTAKwr7CxUNPKcyJvVgilvjGkKz2r7CDA=="
+  "sig": "OzRXj16g6Rq/J4mO2Mff138ZAO7uaT6c1TF+GUL0yu073bfsG/ZgPWvaPM/Uh/Gelr8m5Y339JzWMKmV8PAZBA==",
+  "sig2": "SDUbvlyDWzD8kkVBjiYKlHX/WN5vk7wou/vQj4cf5lNWrpD62RjQLlSF/RH6B+nl59zpKSWlZG97zsQKyOPkAw=="
 }
