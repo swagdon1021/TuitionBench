@@ -1,11 +1,11 @@
 {
-  "version": "1.0.50",
+  "version": "1.0.51",
   "minNative": 3,
-  "build": 60,
-  "url": "https://raw.githubusercontent.com/swagdon1021/TuitionBench/main/tutorshelf-web-1.0.50.zip",
-  "sha256": "3ede5b8c76b7b8b8a8f84470207b4b3513eea371307f49d19544f9577a46950c",
-  "notes": "A line on the home screen now says when notifications are off, with one tap to turn them on. Update, then reopen once.",
-  "size": 13521667,
-  "sig": "GBZVR9h58XQ2p4L3E4k/LX8oupUD3m0vCVsfkeo4NfPel2yTNVVt3cBya/6/DWzZWV0bbsIpZwU5HjDLFunUDg==",
-  "sig2": "RQXRx7AtGIVBx2E/kFLDLuy4e+Dbfh0Q4FXCb0ie4C5OqZlFgQbJI94qIikdfhd+2E3HprVXB/j7yW60LYAVCQ=="
+  "build": 62,
+  "url": "https://raw.githubusercontent.com/swagdon1021/TuitionBench/main/tutorshelf-web-1.0.51.zip",
+  "sha256": "ae1521e3ec01940e701309e5665918038a7d73364fc441654c3eb5db521c3d0b",
+  "notes": "Batch chat with unread counts, teachers assigned to their own classes, a review queue for documents, and a reminder fix. Update, then reopen once.",
+  "size": 13525867,
+  "sig": "B/UbatZaRVAyjXfx7G02cAQkWQfnHHLTgRn3z1pjB9EY0dKhcQWkM64LsPP/cuR7GI4PZRIPHZkSiWoF4EpuBA==",
+  "sig2": "nSRPH9cLmn86GgAv90fHfsXH/wgtHZ469FTM4Di9spR0pj+aqlz3WTTAKwr7CxUNPKcyJvVgilvjGkKz2r7CDA=="
 }
