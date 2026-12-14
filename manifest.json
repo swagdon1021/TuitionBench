@@ -3,9 +3,9 @@
   "minNative": 3,
   "build": 63,
   "url": "https://raw.githubusercontent.com/swagdon1021/TuitionBench/main/tutorshelf-web-1.0.52.zip",
-  "sha256": "ae1521e3ec01940e701309e5665918038a7d73364fc441654c3eb5db521c3d0b",
+  "sha256": "9667f83efd3a6d091f01cbc72532db5d2f11b935eae01e5e3d8cc795693376a1",
   "notes": "A new screen explains why a message can be late, with the exact switches for Vivo, Xiaomi, Samsung, Realme, Oppo and other Android phones. Update, then reopen once.",
-  "size": 13525867,
-  "sig": "OzRXj16g6Rq/J4mO2Mff138ZAO7uaT6c1TF+GUL0yu073bfsG/ZgPWvaPM/Uh/Gelr8m5Y339JzWMKmV8PAZBA==",
-  "sig2": "SDUbvlyDWzD8kkVBjiYKlHX/WN5vk7wou/vQj4cf5lNWrpD62RjQLlSF/RH6B+nl59zpKSWlZG97zsQKyOPkAw=="
+  "size": 13557844,
+  "sig": "xZRcNY2uHzE9fON7P4gK6UM5IMBlij4x9u5zo0UvEZ5HCt8VBQU1m0y5Gm7KZbaxHMPSBff6fB/4VI9VPTjxCw==",
+  "sig2": "g7b64ypTGfXx4AWbK8ZvsQ/OZo4s5iSPYY0EFxDKGw0cGUQ7gcBlukwuh/8xDcsU9UJlN+ZimiYIb4mxeXPzBw=="
 }
