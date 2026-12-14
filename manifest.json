@@ -1,11 +1,11 @@
 {
   "version": "1.0.55",
   "minNative": 3,
-  "build": 68,
+  "build": 69,
   "url": "https://raw.githubusercontent.com/swagdon1021/TuitionBench/main/tutorshelf-web-1.0.55.zip",
-  "sha256": "af3feeef94b9b6ffa99f1ac306dccb3b16b956ea1242054cf8f25bc02a4c67dd",
+  "sha256": "d8344cc860f4dd91dcc3bb66b3ab13d65e166ad0d097ef02dff7d0ab17c70705",
   "notes": "The microphone question now only appears in a class chat, where voice notes are, instead of covering whatever screen you were on after opening the app.",
-  "size": 13594180,
-  "sig": "QtqvVBRzww0dA+S0jAoLyVNYzciWT+ZayCF/hYMW86l/Z9sS3a4Va4yQMLSwkfYytOphNidvqR72h5fTbzTRDg==",
-  "sig2": "KxWeuQl/yuLFncMKPwILNdHBnsJPVSBqZlEIAYBq227dg/VGbnx91frGxi5FdPX0OiTcC2VM+quNk+sCcAsZBQ=="
+  "size": 13594010,
+  "sig": "pALLAGIXTppfBcDniWknZteZVY6TU3OhiQ13MN4JvzSLa8BRJIpTB5whOnOwT99hU60l32i05D2sDB5TcpxMDw==",
+  "sig2": "3yHjnbEYbKHDuhL0QM7BGNeaYIyzNnaxTT1FRQf6pxaGJ1JsrzEH8CRBIVSqO6RmZeUpifkziFBoNQblx0d/Cg=="
 }
