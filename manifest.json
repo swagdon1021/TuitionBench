@@ -1,11 +1,11 @@
 {
   "version": "1.0.54",
   "minNative": 3,
-  "build": 65,
+  "build": 66,
   "url": "https://raw.githubusercontent.com/swagdon1021/TuitionBench/main/tutorshelf-web-1.0.54.zip",
-  "sha256": "a74614b80a7f70ad084d9950c18269ac004048c1de4667808ad56826d90bc589",
+  "sha256": "3c5523e244117f4e00fe77a618f89bb642cf91c2483e1f3dab2700dff3cf01c9",
   "notes": "The phone steps now match your Android version: Vivo on Android 8 gets the older paths, newer phones get the newer ones, and the app shows which version the steps are for. Update, then reopen once.",
-  "size": 13594224,
-  "sig": "P1NsQu7vwtvicdtquzSJ6klwTgi1K5KBSzyilMvgsKtnGq++Hsjxh2jTRDJoj14g+e/MZDA1zp6MO0QLMr5DBQ==",
-  "sig2": "7myebLBvip2qBmfyNjEaualeSCtpWaQHtFdpB1VkazgbDYI3AEv/GxVTwpwUeHeyqZ71+nzWDv2mODHPr2JEBg=="
+  "size": 13593939,
+  "sig": "aXteq7M9LAp8HMCB3P09z9DLdvH/54oN/A8IZK2UL2exDzkTtE3BG3ctuM6x6fGRq0ZMF5w50YWI/6G78Do2Ag==",
+  "sig2": "4mSCKvD72sq6OgEuAORAipVyVi1oQnxh1DZPthQ31gZd7L3yksIT7BtQUZXbJSYMBIGzsyc6QiAGS/tUG9JmBg=="
 }
