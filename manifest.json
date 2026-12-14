@@ -1,11 +1,11 @@
 {
-  "version": "1.0.54",
+  "version": "1.0.55",
   "minNative": 3,
-  "build": 67,
-  "url": "https://raw.githubusercontent.com/swagdon1021/TuitionBench/main/tutorshelf-web-1.0.54.zip",
+  "build": 68,
+  "url": "https://raw.githubusercontent.com/swagdon1021/TuitionBench/main/tutorshelf-web-1.0.55.zip",
   "sha256": "af3feeef94b9b6ffa99f1ac306dccb3b16b956ea1242054cf8f25bc02a4c67dd",
-  "notes": "The reminder screen now shows the build number properly, and the two version numbers on the update card are labelled so they no longer look like a contradiction. Update, then reopen once.",
+  "notes": "The microphone question now only appears in a class chat, where voice notes are, instead of covering whatever screen you were on after opening the app.",
   "size": 13594180,
-  "sig": "ZxXHD2fS2o53tepL+ZRyvzGXjP8/8fPwCI0Txty+A/FtFnQrP2NZF54+Eb0dK1RJkC1AWsi93EvihPCq/7yuBQ==",
-  "sig2": "J7iovOaH2jmz2p3pvKcxQMfARfdjlRorseaYdanExaC4qWUsaVH7TNBMcGlZo1JGWoYvpxapITRofZklirEjAA=="
+  "sig": "QtqvVBRzww0dA+S0jAoLyVNYzciWT+ZayCF/hYMW86l/Z9sS3a4Va4yQMLSwkfYytOphNidvqR72h5fTbzTRDg==",
+  "sig2": "KxWeuQl/yuLFncMKPwILNdHBnsJPVSBqZlEIAYBq227dg/VGbnx91frGxi5FdPX0OiTcC2VM+quNk+sCcAsZBQ=="
 }
