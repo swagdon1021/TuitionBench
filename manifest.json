@@ -1,11 +1,11 @@
 {
   "version": "1.0.54",
   "minNative": 3,
-  "build": 66,
+  "build": 67,
   "url": "https://raw.githubusercontent.com/swagdon1021/TuitionBench/main/tutorshelf-web-1.0.54.zip",
-  "sha256": "3c5523e244117f4e00fe77a618f89bb642cf91c2483e1f3dab2700dff3cf01c9",
-  "notes": "The phone steps now match your Android version: Vivo on Android 8 gets the older paths, newer phones get the newer ones, and the app shows which version the steps are for. Update, then reopen once.",
-  "size": 13593939,
-  "sig": "aXteq7M9LAp8HMCB3P09z9DLdvH/54oN/A8IZK2UL2exDzkTtE3BG3ctuM6x6fGRq0ZMF5w50YWI/6G78Do2Ag==",
-  "sig2": "4mSCKvD72sq6OgEuAORAipVyVi1oQnxh1DZPthQ31gZd7L3yksIT7BtQUZXbJSYMBIGzsyc6QiAGS/tUG9JmBg=="
+  "sha256": "af3feeef94b9b6ffa99f1ac306dccb3b16b956ea1242054cf8f25bc02a4c67dd",
+  "notes": "The reminder screen now shows the build number properly, and the two version numbers on the update card are labelled so they no longer look like a contradiction. Update, then reopen once.",
+  "size": 13594180,
+  "sig": "ZxXHD2fS2o53tepL+ZRyvzGXjP8/8fPwCI0Txty+A/FtFnQrP2NZF54+Eb0dK1RJkC1AWsi93EvihPCq/7yuBQ==",
+  "sig2": "J7iovOaH2jmz2p3pvKcxQMfARfdjlRorseaYdanExaC4qWUsaVH7TNBMcGlZo1JGWoYvpxapITRofZklirEjAA=="
 }
