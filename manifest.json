@@ -1,11 +1,11 @@
 {
-  "version": "1.0.52",
+  "version": "1.0.53",
   "minNative": 3,
-  "build": 63,
-  "url": "https://raw.githubusercontent.com/swagdon1021/TuitionBench/main/tutorshelf-web-1.0.52.zip",
-  "sha256": "9667f83efd3a6d091f01cbc72532db5d2f11b935eae01e5e3d8cc795693376a1",
-  "notes": "A new screen explains why a message can be late, with the exact switches for Vivo, Xiaomi, Samsung, Realme, Oppo and other Android phones. Update, then reopen once.",
-  "size": 13557844,
-  "sig": "xZRcNY2uHzE9fON7P4gK6UM5IMBlij4x9u5zo0UvEZ5HCt8VBQU1m0y5Gm7KZbaxHMPSBff6fB/4VI9VPTjxCw==",
-  "sig2": "g7b64ypTGfXx4AWbK8ZvsQ/OZo4s5iSPYY0EFxDKGw0cGUQ7gcBlukwuh/8xDcsU9UJlN+ZimiYIb4mxeXPzBw=="
+  "build": 64,
+  "url": "https://raw.githubusercontent.com/swagdon1021/TuitionBench/main/tutorshelf-web-1.0.53.zip",
+  "sha256": "7a90b012434fa98e862931554f76911086aaccc561da541601a1df80e8d2fdd4",
+  "notes": "The app now says plainly when your phone cleared its reminders, and the phone steps cover Vivo, Xiaomi, Samsung, Realme and Oppo in English, Bengali and Hindi. Update, then reopen once.",
+  "size": 13561192,
+  "sig": "jiCvxR1xK2z9r1GeAwGlXvZ57//Wq6gQyKCS8rX8Zf3JWaVLWOoE9tdzF2xttvldPg9p2MmdFNj5TZQSyHdtDg==",
+  "sig2": "IH42irQJFm/dMy79xDQWRrBDStNMQJ+6bzYydTdN1RHMmYr5Q1VY3gqDZJKkH+zXkH2lP1Q8nYDX00v75JxnDQ=="
 }
