@@ -1,11 +1,11 @@
 {
- "version": "1.0.57",
- "minNative": 4,
- "build": 71,
- "url": "https://github.com/swagdon1021/TuitionBench/releases/download/v1.0.57/tutorshelf-web-1.0.57.zip",
- "sha256": "aaa906bacf9fff7e8089aca7c462da8d5c3aebd36b0001d681276ecda511ee39",
- "size": 13715663,
- "notes": "Nine fixes from your recording: the QR screen is now on Home and in Settings, Settings taps stay put, chats are named after the class, the Sir badge shows, help page fixed.",
- "sig": "W1aW2dhTK49uNwKIeEk8CHHZQLIgYDebKlGPTfwLYyAhFsIuVJhWgr+hlXlZjnlzEcaarQbnZB8udNxtdwcnDQ==",
- "sig2": "DpvpNsRhamvtHhJXVyhx/RyzKioYwcIlUKEg4XbSRoYZVceS5dUfjkmSUUMxna5XI66StwrDcKG5p7bQ44MxBA=="
+  "version": "1.0.58",
+  "minNative": 4,
+  "url": "https://github.com/swagdon1021/TuitionBench/releases/download/v1.0.58/tutorshelf-web-1.0.58.zip",
+  "sha256": "7e709066c39f0735d41327a697e1bcf694a87904e8d0a1a345e953a9c819b878",
+  "notes": "The QR code has its own icon on Home now. Teachers open it to add a student, students open it to scan. The QR row in Settings is gone, and the profile screen no longer crashes.",
+  "build": 72,
+  "size": 13717120,
+  "sig": "JWrdR+6UGhoxCH5dWAYTN3aIQfnkvwTftIEpfOfGZG/pEd/6c2W1dICx5/ZI7YPbnKylQmWlg0SwzeRh2FeUDQ==",
+  "sig2": "bK9lfn27JH9Mlc3ughley9iBqb2jY7sFC8Kro8jfXqdh4Aum5g/nPvFsYF8o1Fz5+t3aEs3YiJVgrsAiBrCRAg=="
 }
