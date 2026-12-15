@@ -1,0 +1,11 @@
+{
+  "version": "1.0.60",
+  "minNative": 4,
+  "url": "https://github.com/swagdon1021/TuitionBench/releases/download/v1.0.60/tutorshelf-web-1.0.60.zip",
+  "sha256": "7a0fb70dca89b07b682e1a913dbe2cd6e68dfcbc177f074f951279e3b7a102e4",
+  "notes": "Fixes the update check: it now reads the newest published update even in the first minutes after a publish, and shows both version numbers.",
+  "build": 74,
+  "size": 13717327,
+  "sig": "s3/OYniUx1Had0Cw3a7IlYjXCYGNyvYKEZ29Xj3vDb+ViOQ9wAufMDKPwKsoogEH9D0glL0/M77GxeOb+9j5BA==",
+  "sig2": "Xm1NuIAGtYgaTddMWMzfgDMBAY+QJVJcaofz8A+2VwoG1gzuopi/znrtZYNvp4dlh2F49PVWEIC3idjpilpaCw=="
+}
