@@ -1,11 +1,11 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "minNative": 4,
-  "url": "https://github.com/swagdon1021/TuitionBench/releases/download/v1.0.0/tutorshelf-web-1.0.0.zip",
-  "sha256": "c1e36716b38adaf060146ad5d5151fea833a7f4bdebaf9df6761d8d88fe54e16",
-  "notes": "First public version of TuitionBench. Students, fees, attendance, timetable, exams, chat and notices, all in one place. Installs from this file, not the Play Store.",
-  "build": 75,
-  "size": 13773056,
-  "sig": "vocBmSGrmsS37eTvVk1Fjuv3a+DSbTMMbpM24SMCHW8Mq7yKE3LNQY9KIeRGJKg2urgPHGGa7YcL0ZcPsD91CA==",
-  "sig2": "7IhzFrSEPRTZLkTPcu+3eHvnj42hTzrkvU+ZGh0YByviVUg5Rea+56Bf+vNeJY24idmVPrI/Z1P72cpXP5xXCA=="
+  "url": "https://github.com/swagdon1021/TuitionBench/releases/download/v1.0.0/tutorshelf-web-1.0.1.zip",
+  "sha256": "811985ff37fa7589dcf954b53ee353ce50592bac33d2036b6576e3d7b3d1f650",
+  "notes": "Account deletion now keeps your account for 30 days so you can come back, and the app says so.",
+  "build": 77,
+  "size": 13775397,
+  "sig": "XWpwgwT5eMGVc7rWq26x6N1GeLezvW+r8bJ5Qx28rPO5ow1j1pgWMsinQbHB2yhUA7DdSoIKkOWo2QI7zGqiBw==",
+  "sig2": "mUa/Ngxamy1RPWVFQPPD3vVxyWRscIkU6ww9hi8AX8dk4vckDyZpJxkYNLA08ii1vXTvpU7EOSETIXiyFyMCBA=="
 }
