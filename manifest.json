@@ -1,11 +1,11 @@
 {
-  "version": "1.0.1",
+  "version": "1.0.2",
   "minNative": 4,
-  "build": 78,
-  "url": "https://github.com/swagdon1021/TuitionBench/releases/download/v1.0.0/tutorshelf-web-1.0.1.zip",
-  "sha256": "811985ff37fa7589dcf954b53ee353ce50592bac33d2036b6576e3d7b3d1f650",
-  "size": 13775397,
-  "notes": "Account deletion now keeps your account for 30 days so you can come back, and the app says so.",
-  "sig": "XWpwgwT5eMGVc7rWq26x6N1GeLezvW+r8bJ5Qx28rPO5ow1j1pgWMsinQbHB2yhUA7DdSoIKkOWo2QI7zGqiBw==",
-  "sig2": "CqYz6BB/4kqgb4h+dHjVbS4j139AelepnYGJDgoSUY2298tLqQwJS8YSlKfX6xnhSxkLEVhQspoGjkrjfN4lCw=="
+  "url": "https://github.com/swagdon1021/TuitionBench/releases/download/v1.0.0/tutorshelf-web-1.0.2.zip",
+  "sha256": "4b28e191a53ccdb12b814f8aff3f291ae65f3e3dae5df75e7af146b226a5a799",
+  "notes": "Settings now shows one version number, the app's own. A content update arrives by itself and does not change it.",
+  "build": 79,
+  "size": 13775738,
+  "sig": "y8etyaEEnscXN4sKY1u9yy7vPM1GSVrxXIaiI55pLcB56ZU8NHCxUJ2NmXLU6HxCvEcBr6jgOK/T/LXNvn6TDQ==",
+  "sig2": "nqHIM0bq82W0zc/GVUzVUJYvkFG4XE+fBxFcyTMyrNIksWhSjYxhsnPcSZeQtgUEWw7UQ7JtdLkUFy38WXoNDg=="
 }
