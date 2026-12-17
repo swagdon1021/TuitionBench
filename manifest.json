@@ -1,11 +1,11 @@
 {
-  "version": "1.0.4",
+  "version": "1.0.5",
   "minNative": 4,
-  "url": "https://github.com/swagdon1021/TuitionBench/releases/download/v1.0.0/tutorshelf-web-1.0.4.zip",
-  "sha256": "38744e446bb8bb28079f45ebc34296583398efbec57493c47ba346f1ce7449bc",
-  "notes": "Twenty fixes from his screen recording: attendance marks, save button, Settings loading, chat titles, and the rest.",
-  "build": 81,
-  "size": 13782903,
-  "sig": "txmqsEwxCtWmTlY4reY7qRSOY/3t3+BHBOCW6vpxoOgUSatI8ZmksNWbnJBGpvN/ydnmIv339i8pOuNqVK5RDQ==",
-  "sig2": "NbG2cMyMO8r6mmMFxvtJcKXyIf6sBrBd4y0HGlhYQHH+ICDm3o3/FrtWRYeNFZJaykA1ECqlIfjVEHhTH033Dw=="
+  "url": "https://github.com/swagdon1021/TuitionBench/releases/download/v1.0.0/tutorshelf-web-1.0.5.zip",
+  "sha256": "c5175c6f905fd73f4a7af0357478f7f09ff98aee8f5c98500db89e97a481955d",
+  "notes": "Chats are now one per class and subject, and the three buttons sit in their own bar so they stop covering class rows.",
+  "build": 82,
+  "size": 13783486,
+  "sig": "KFdN/YkYed4nuCj4UmuS+aU8TCyhTtvswW7ygB4XFga0BiHT9CmWVbQJUZTlixDrDTU//js2BuxL7fyYRJrtCg==",
+  "sig2": "6rpaaNG3Iu2PLraReBee0fCix6R675qDxpekCIdNHGqdyPQLR0jpPsi5PoxyDysnDiE08bn3krBw4qHesNr0CA=="
 }
