@@ -1,11 +1,11 @@
 {
-  "version": "1.0.2",
+  "version": "1.0.3",
   "minNative": 4,
-  "url": "https://github.com/swagdon1021/TuitionBench/releases/download/v1.0.0/tutorshelf-web-1.0.2.zip",
-  "sha256": "4b28e191a53ccdb12b814f8aff3f291ae65f3e3dae5df75e7af146b226a5a799",
-  "notes": "Settings now shows one version number, the app's own. A content update arrives by itself and does not change it.",
-  "build": 79,
-  "size": 13775738,
-  "sig": "y8etyaEEnscXN4sKY1u9yy7vPM1GSVrxXIaiI55pLcB56ZU8NHCxUJ2NmXLU6HxCvEcBr6jgOK/T/LXNvn6TDQ==",
-  "sig2": "nqHIM0bq82W0zc/GVUzVUJYvkFG4XE+fBxFcyTMyrNIksWhSjYxhsnPcSZeQtgUEWw7UQ7JtdLkUFy38WXoNDg=="
+  "url": "https://github.com/swagdon1021/TuitionBench/releases/download/v1.0.0/tutorshelf-web-1.0.3.zip",
+  "sha256": "5fe2522489bf2f3d8a2ed4fb71158a04698550ba2f5a50b22defd13d368dbbc2",
+  "notes": "Updates are now checked by build number, so a freshly installed app no longer asks you to update it.",
+  "build": 80,
+  "size": 13776472,
+  "sig": "JD5FongbLCUQM6T3S1Bh4WKrkp/H3iyzSc7o+MC6esJcgW9FvO6DFShlEsRgfq6L8YGspEJM5+p2uFFaoDhCBw==",
+  "sig2": "PzPV17h4bHh6sPYM3LhzmCoU0L6yQj9BBMRX4d/X//HZjiTe0SeHyxtKclf09WHCwQbJGmQtlmmREJdA3YxSBA=="
 }
