@@ -1,11 +1,11 @@
 {
-  "version": "1.0.3",
+  "version": "1.0.4",
   "minNative": 4,
-  "url": "https://github.com/swagdon1021/TuitionBench/releases/download/v1.0.0/tutorshelf-web-1.0.3.zip",
-  "sha256": "5fe2522489bf2f3d8a2ed4fb71158a04698550ba2f5a50b22defd13d368dbbc2",
-  "notes": "Updates are now checked by build number, so a freshly installed app no longer asks you to update it.",
-  "build": 80,
-  "size": 13776472,
-  "sig": "JD5FongbLCUQM6T3S1Bh4WKrkp/H3iyzSc7o+MC6esJcgW9FvO6DFShlEsRgfq6L8YGspEJM5+p2uFFaoDhCBw==",
-  "sig2": "PzPV17h4bHh6sPYM3LhzmCoU0L6yQj9BBMRX4d/X//HZjiTe0SeHyxtKclf09WHCwQbJGmQtlmmREJdA3YxSBA=="
+  "url": "https://github.com/swagdon1021/TuitionBench/releases/download/v1.0.0/tutorshelf-web-1.0.4.zip",
+  "sha256": "38744e446bb8bb28079f45ebc34296583398efbec57493c47ba346f1ce7449bc",
+  "notes": "Twenty fixes from his screen recording: attendance marks, save button, Settings loading, chat titles, and the rest.",
+  "build": 81,
+  "size": 13782903,
+  "sig": "txmqsEwxCtWmTlY4reY7qRSOY/3t3+BHBOCW6vpxoOgUSatI8ZmksNWbnJBGpvN/ydnmIv339i8pOuNqVK5RDQ==",
+  "sig2": "NbG2cMyMO8r6mmMFxvtJcKXyIf6sBrBd4y0HGlhYQHH+ICDm3o3/FrtWRYeNFZJaykA1ECqlIfjVEHhTH033Dw=="
 }
