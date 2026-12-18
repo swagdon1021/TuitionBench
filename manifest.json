@@ -1,11 +1,11 @@
 {
-  "version": "1.0.7",
+  "version": "1.0.8",
   "minNative": 4,
-  "url": "https://github.com/swagdon1021/TuitionBench/releases/download/v1.0.0/tutorshelf-web-1.0.7.zip",
-  "sha256": "0c60e32f34fbd908c80c5724b6750c6eaeadb2a96d016cd0d7bdf9fa51d4c52c",
-  "notes": "Settings shows the Android version on the logged-in devices row.",
-  "build": 84,
-  "size": 13810491,
-  "sig": "FxSxgIKJ+xRoHj5NMWUoSFw7Flw2ab4mpZOmsPG+nEq5SOS+FKZa5a7RIk4/37k2pPNNvGdM3+Ry/5twtzvJDg==",
-  "sig2": "fNf2NpvQtL3kXVvAl3DrOzU402fgciZaogKOhkDx3JaB3O9E0KQE8BFZACoIAbeNC8ncKdqHiEfiqACQR85+Bg=="
+  "url": "https://github.com/swagdon1021/TuitionBench/releases/download/v1.0.0/tutorshelf-web-1.0.8.zip",
+  "sha256": "397e35a683c644cd9886a653ea17bdbfc0d96979009a4bbe9f4dce40d396fdbe",
+  "notes": "Centre and teacher photos for students.",
+  "build": 85,
+  "size": 13811150,
+  "sig": "JmMPpmsvFNF8fnmXxTewjQQ19wDedQ+O3sM6kuZ0koNl+DfkEdfDW0XmXnoUUv2Qt/R8lRp450rGH51cluohCg==",
+  "sig2": "9XkW4279feAyD2CGheTFpS5zPuts4dqWGXCcNoTpV6ybNNMrqBFIaXgBd8JzocnmTIMTecaGZVb+xEoY58MrCQ=="
 }
