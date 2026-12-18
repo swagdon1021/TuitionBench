@@ -1,11 +1,11 @@
 {
-  "version": "1.0.10",
+  "version": "1.0.11",
   "minNative": 4,
-  "url": "https://github.com/swagdon1021/TuitionBench/releases/download/v1.0.0/tutorshelf-web-1.0.10.zip",
-  "sha256": "93a6c7fbc2f22f7c88fc8e7a9147deec06dbbb544c230f2902b2a7931f06af2b",
-  "notes": "The floating bar sits in its own rounded panel, the student bar has two buttons, and the student home card shows the centre picture.",
-  "build": 87,
-  "size": 13811936,
-  "sig": "BLPHSKclrXXaTYtbqjKmo9fM/VpPIZI7Hkf6KJNZHZeb3eWWreNgNFgMLicFG5CmjjqkqruPZclI+4pcm3z9BQ==",
-  "sig2": "+cKMoSCZ1z0g6AJ2d0fnawPUG2A51WnY6SiXF9VsV6lnZ8cYZzmRpT1XsbkEYKpnfgAhuMoSmpYVhs0sAbYzCg=="
+  "url": "https://github.com/swagdon1021/TuitionBench/releases/download/v1.0.0/tutorshelf-web-1.0.11.zip",
+  "sha256": "c605c5b440e16aebbc804564b7a94fe91d2053ac9640a3a50c45c6593135742b",
+  "notes": "Share a centre with a link anyone can open. Premium Home back to its search field and QR-Add-search row. The class picker no longer repeats a class name.",
+  "build": 88,
+  "size": 13790981,
+  "sig": "BnhfJ54l3Gxitt3do3V2eEBREGWi/dwoC3J6OcflXdPme8OkxcpgAZBQvKHjpfpJn47ZtyC+cGEU3H2m8KkODA==",
+  "sig2": "UfhruOdojpU46M1M0wIdjlHPhgC68k1HlHFZSYkMbFFQypcLHssaGX2rDPlXStJehmtGb/2tYcp44GM9JW4XAg=="
 }
