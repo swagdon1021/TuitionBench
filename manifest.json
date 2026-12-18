@@ -1,11 +1,11 @@
 {
-  "version": "1.0.12",
+  "version": "1.0.13",
   "minNative": 4,
-  "url": "https://github.com/swagdon1021/TuitionBench/releases/download/v1.0.0/tutorshelf-web-1.0.12.zip",
-  "sha256": "9606e2cca7492dddd6b7f3aaeaf2e26efd4c02de6146d8a9b05edc0701a4a713",
-  "notes": "Signing up and backing out leaves no role behind: the same email can start again as a teacher or a student, and only a finished account keeps its role.",
-  "build": 89,
-  "size": 13791283,
-  "sig": "gIeh7l+BJjc7/vnSonn2LW2fDZbiu8AECVWWjHLDwai59Bk9mEK2JtJJNXHlStRY+WqXEreuAJ/vNvViOu9AAQ==",
-  "sig2": "+kxCH4trITCq1mv60keVzonCVTn0s0feBSb4UcXfos4DSGceRhO3Dp9lkQQ4ZfqexQvE8jIfVzB3+Bnt4whMCQ=="
+  "url": "https://github.com/swagdon1021/TuitionBench/releases/download/v1.0.0/tutorshelf-web-1.0.13.zip",
+  "sha256": "9aa9624df53b7270f8b4191482368e9d26cd5d5d9d697c47ce366f822ec69152",
+  "notes": "A sign-up you backed out of no longer blocks the other side, on the phone as well as on the server: the same Google account or email can start again as a teacher or a student.",
+  "build": 90,
+  "size": 13791238,
+  "sig": "d/HXdMbBq22QRn6CzirEF4QETUF45lxameQwam3VLsHD6NGTEGMHnMTdB2okpmcg4pxqyv8QaaDyEvfQct2XAQ==",
+  "sig2": "FnmCDetemGXBdI8Hir+yDYDGk25CXR+J216wVMYnJSfQaIxrz9wlfsXyhk3DAOP12/TcyPi2GUesZ2Hf1Dq5Dw=="
 }
