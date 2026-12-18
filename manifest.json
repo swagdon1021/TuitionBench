@@ -1,11 +1,11 @@
 {
-  "version": "1.0.9",
+  "version": "1.0.10",
   "minNative": 4,
-  "url": "https://github.com/swagdon1021/TuitionBench/releases/download/v1.0.0/tutorshelf-web-1.0.9.zip",
-  "sha256": "2b3b35d6cad388d00a4f880389658347ab16e187d2035eecd67a4b62f64a2b77",
-  "notes": "Student floating controls, and the app icon as the default centre picture.",
-  "build": 86,
-  "size": 13811607,
-  "sig": "zNJaVGIn2MX91xdb5rEf3hYu2IWFvDVB/6kLZ58NKHtpjrHHGR2Z4bEsrfCLqgbb9uGKxWZgvqw5d6DVPKneDw==",
-  "sig2": "TCQBfJtcmzwYBtdAe6a5qNJRx1N3uvcKhntxDqDlWaGkeuFThBcYATgLblmIZVdbh49+EqI+h+1NpmKacTpPBg=="
+  "url": "https://github.com/swagdon1021/TuitionBench/releases/download/v1.0.0/tutorshelf-web-1.0.10.zip",
+  "sha256": "93a6c7fbc2f22f7c88fc8e7a9147deec06dbbb544c230f2902b2a7931f06af2b",
+  "notes": "The floating bar sits in its own rounded panel, the student bar has two buttons, and the student home card shows the centre picture.",
+  "build": 87,
+  "size": 13811936,
+  "sig": "BLPHSKclrXXaTYtbqjKmo9fM/VpPIZI7Hkf6KJNZHZeb3eWWreNgNFgMLicFG5CmjjqkqruPZclI+4pcm3z9BQ==",
+  "sig2": "+cKMoSCZ1z0g6AJ2d0fnawPUG2A51WnY6SiXF9VsV6lnZ8cYZzmRpT1XsbkEYKpnfgAhuMoSmpYVhs0sAbYzCg=="
 }
