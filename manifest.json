@@ -1,11 +1,11 @@
 {
-  "version": "1.0.11",
+  "version": "1.0.12",
   "minNative": 4,
-  "url": "https://github.com/swagdon1021/TuitionBench/releases/download/v1.0.0/tutorshelf-web-1.0.11.zip",
-  "sha256": "c605c5b440e16aebbc804564b7a94fe91d2053ac9640a3a50c45c6593135742b",
-  "notes": "Share a centre with a link anyone can open. Premium Home back to its search field and QR-Add-search row. The class picker no longer repeats a class name.",
-  "build": 88,
-  "size": 13790981,
-  "sig": "BnhfJ54l3Gxitt3do3V2eEBREGWi/dwoC3J6OcflXdPme8OkxcpgAZBQvKHjpfpJn47ZtyC+cGEU3H2m8KkODA==",
-  "sig2": "UfhruOdojpU46M1M0wIdjlHPhgC68k1HlHFZSYkMbFFQypcLHssaGX2rDPlXStJehmtGb/2tYcp44GM9JW4XAg=="
+  "url": "https://github.com/swagdon1021/TuitionBench/releases/download/v1.0.0/tutorshelf-web-1.0.12.zip",
+  "sha256": "9606e2cca7492dddd6b7f3aaeaf2e26efd4c02de6146d8a9b05edc0701a4a713",
+  "notes": "Signing up and backing out leaves no role behind: the same email can start again as a teacher or a student, and only a finished account keeps its role.",
+  "build": 89,
+  "size": 13791283,
+  "sig": "gIeh7l+BJjc7/vnSonn2LW2fDZbiu8AECVWWjHLDwai59Bk9mEK2JtJJNXHlStRY+WqXEreuAJ/vNvViOu9AAQ==",
+  "sig2": "+kxCH4trITCq1mv60keVzonCVTn0s0feBSb4UcXfos4DSGceRhO3Dp9lkQQ4ZfqexQvE8jIfVzB3+Bnt4whMCQ=="
 }
