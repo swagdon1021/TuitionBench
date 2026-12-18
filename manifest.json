@@ -1,11 +1,11 @@
 {
-  "version": "1.0.8",
+  "version": "1.0.9",
   "minNative": 4,
-  "url": "https://github.com/swagdon1021/TuitionBench/releases/download/v1.0.0/tutorshelf-web-1.0.8.zip",
-  "sha256": "397e35a683c644cd9886a653ea17bdbfc0d96979009a4bbe9f4dce40d396fdbe",
-  "notes": "Centre and teacher photos for students.",
-  "build": 85,
-  "size": 13811150,
-  "sig": "JmMPpmsvFNF8fnmXxTewjQQ19wDedQ+O3sM6kuZ0koNl+DfkEdfDW0XmXnoUUv2Qt/R8lRp450rGH51cluohCg==",
-  "sig2": "9XkW4279feAyD2CGheTFpS5zPuts4dqWGXCcNoTpV6ybNNMrqBFIaXgBd8JzocnmTIMTecaGZVb+xEoY58MrCQ=="
+  "url": "https://github.com/swagdon1021/TuitionBench/releases/download/v1.0.0/tutorshelf-web-1.0.9.zip",
+  "sha256": "2b3b35d6cad388d00a4f880389658347ab16e187d2035eecd67a4b62f64a2b77",
+  "notes": "Student floating controls, and the app icon as the default centre picture.",
+  "build": 86,
+  "size": 13811607,
+  "sig": "zNJaVGIn2MX91xdb5rEf3hYu2IWFvDVB/6kLZ58NKHtpjrHHGR2Z4bEsrfCLqgbb9uGKxWZgvqw5d6DVPKneDw==",
+  "sig2": "TCQBfJtcmzwYBtdAe6a5qNJRx1N3uvcKhntxDqDlWaGkeuFThBcYATgLblmIZVdbh49+EqI+h+1NpmKacTpPBg=="
 }
