@@ -1,11 +1,11 @@
 {
-  "version": "1.0.14",
+  "version": "1.0.15",
   "minNative": 4,
-  "url": "https://github.com/swagdon1021/TuitionBench/releases/download/v1.0.0/tutorshelf-web-1.0.14.zip",
-  "sha256": "b1e7f09381c7099ac1e608bace1a0edc4e59619ea853599ab84044530f34bdb6",
-  "notes": "The Terms tick now gates Google sign-in and sign-up and stays ticked when you return from Google. A code sign-in needs an account that already finished signing up.",
-  "build": 91,
-  "size": 13791305,
-  "sig": "T+BlfrM5x9YFymHiliOaWvRSbac0MBSI/rcD0+gATd0uPrhJ08swYXH2QqoT5bx2pyT+p1CKyKXUFGyqBmieDg==",
-  "sig2": "t6eEdJO7lPIJV4LpRCIMLP8HpY2r1uSjiunGJ2O4Q362TeeUIlIR7RmrwGQ5j+W/U+bVMDcRLvpzA1M0uIn9AA=="
+  "url": "https://github.com/swagdon1021/TuitionBench/releases/download/v1.0.0/tutorshelf-web-1.0.15.zip",
+  "sha256": "97e8a0ae296b0b74705aea3a3950a359968a62ac9f25b5216e44b94faef66049",
+  "notes": "Dates on the account-restore card now use your own day instead of UTC, so an offer made just after midnight no longer reads as yesterday.",
+  "build": 92,
+  "size": 13790437,
+  "sig": "4sKCf+c+p6PSigr2Q0f6Sdl9wDwDOqX+5W+c2y16pin7ZkLHDt2RHgU8ZbeZIJOtjxP0++dJ3IopkCTfq9uNCg==",
+  "sig2": "LLZ1QCLG4JHvwfZUk/ggOE9VbAxfLqyPQ3YcI6RB0TNrC2LqIY3Af0zEfU9koAhwIo1Kt+XVxX+Uq8OqLfQXDw=="
 }
