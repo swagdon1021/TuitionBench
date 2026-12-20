@@ -1,11 +1,11 @@
 {
-  "version": "1.0.15",
+  "version": "1.0.16",
   "minNative": 4,
-  "url": "https://github.com/swagdon1021/TuitionBench/releases/download/v1.0.0/tutorshelf-web-1.0.15.zip",
-  "sha256": "97e8a0ae296b0b74705aea3a3950a359968a62ac9f25b5216e44b94faef66049",
-  "notes": "Dates on the account-restore card now use your own day instead of UTC, so an offer made just after midnight no longer reads as yesterday.",
-  "build": 92,
-  "size": 13790437,
-  "sig": "4sKCf+c+p6PSigr2Q0f6Sdl9wDwDOqX+5W+c2y16pin7ZkLHDt2RHgU8ZbeZIJOtjxP0++dJ3IopkCTfq9uNCg==",
-  "sig2": "LLZ1QCLG4JHvwfZUk/ggOE9VbAxfLqyPQ3YcI6RB0TNrC2LqIY3Af0zEfU9koAhwIo1Kt+XVxX+Uq8OqLfQXDw=="
+  "url": "https://github.com/swagdon1021/TuitionBench/releases/download/v1.0.0/tutorshelf-web-1.0.16.zip",
+  "sha256": "a2ec5f49dae78c77d676597cd2242b3081979d944c42ba69a5e573048c1350bb",
+  "notes": "The update screen now shows the real download on a slow line: percentage, MB done of total, speed and time taken, and it only reports a stall when nothing is arriving.",
+  "build": 93,
+  "size": 13791488,
+  "sig": "UP0hzwE+GWTExR9+eNp7md9F6IxpZlZYNPp7hnIVtLKQpy94EldnVPGGCaMY3qYmohANujRvJkFOEMDp/o4iBg==",
+  "sig2": "N1qdL4nQgZeFwId0EsPBhnUPme+ZTXRIPi73o0pJu9r3CQ9OLQ3hBpub8tUmeWWyZJPKZnFhVVco6yFj3ZO/DQ=="
 }
