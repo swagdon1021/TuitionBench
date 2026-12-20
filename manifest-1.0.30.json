@@ -1,9 +1,0 @@
-{
-  "version": "1.0.30",
-  "minNative": 4,
-  "url": "https://raw.githubusercontent.com/swagdon1021/tutorshelf-updates/main/tutorshelf-web-1.0.30.zip",
-  "sha256": "948ec659d32ddfc84dd6a2be0ac2fd1e296b9623c29657c4b0f644bdecc199c9",
-  "notes": "App files only. Notifications fixed: readable unread titles, no header overlap, one card per request, a decided request clears its badge, old stale cards heal, and signing out removes this phone.",
-  "size": 13308695,
-  "sig": "VjsFf+fBVw95FjotQdZH2EpoJiGuPKQc725clurjeaotZxW/+Ne5zk/EgjuoqxxKg4p86gjmvb+hiRVKR75uCQ=="
-}

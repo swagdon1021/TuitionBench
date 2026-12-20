@@ -1,9 +1,0 @@
-{
-  "version": "1.0.38",
-  "minNative": 4,
-  "url": "https://raw.githubusercontent.com/swagdon1021/tutorshelf-updates/main/tutorshelf-web-1.0.38.zip",
-  "sha256": "babdf60332876bac3c74d56a83b446f5a27c172c320aebf3f98658fc1ad1e743",
-  "notes": "Attendance badge now reads the marks of the class it shows, so it updates when you come back to Home.",
-  "size": 13338741,
-  "sig": "VjSIIUwlB9JcGSljd1RoB2sBjQtkpQGdzlKMeFwpvZgKtbNg/YfX2R1opJZF96sccuMW8fLNE9IlCXe2FtJECA=="
-}

@@ -1,9 +1,0 @@
-{
- "version": "1.0.40",
- "minNative": 4,
- "url": "https://raw.githubusercontent.com/swagdon1021/tutorshelf-updates/main/tutorshelf-web-1.0.40.zip",
- "sha256": "74e672b5fba0f3ebca5633d8797df1ee7bc49f73f8f436b421859bd976175359",
- "notes": "A finished class you marked now shows as Completed instead of Missed.",
- "size": 13340015,
- "sig": "HylbY5tUsIuGh4ose7VjjDxsDURjkZC9t5OVeP322bwzfnyhduRN3MPxnpPlpa6tnd+/4OZK+v+jPuWNp6IeDA=="
-}

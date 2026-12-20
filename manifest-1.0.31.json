@@ -1,9 +1,0 @@
-{
-  "version": "1.0.31",
-  "minNative": 4,
-  "url": "https://raw.githubusercontent.com/swagdon1021/tutorshelf-updates/main/tutorshelf-web-1.0.31.zip",
-  "sha256": "63c9dd8936fbf39eb7c26e29e7a38655b321e43ac8da21736652b20d200531f0",
-  "notes": "Home and Take attendance show the right subject. Heads can open a teacher's details. Search sits beside the + button. Classes show Upcoming, Ongoing, Completed or Missed.",
-  "size": 13316906,
-  "sig": "WPXkwMIgS72KXgKFuvPtqhNneRKbq1UrOaG8CGtAf12XXFnz/7zwlouCjgaJi7bq7d5Gt+8wmddZcLj8SmvfCA=="
-}

@@ -1,9 +1,0 @@
-{
-  "version": "1.0.37",
-  "minNative": 4,
-  "url": "https://raw.githubusercontent.com/swagdon1021/tutorshelf-updates/main/tutorshelf-web-1.0.37.zip",
-  "sha256": "8bf0ad32f23668ed2f355cfb9bd4302c1d536cf12b39481a2ede466d54433963",
-  "notes": "Attendance badge now counts the students of the class it is showing, not the whole centre, and moves to the next class 30 minutes before it starts.",
-  "size": 13338872,
-  "sig": "3vls191bk1K77siUgXzarWR7JHGsYps25Z20fkLLPjk5OIl4h+6wefLpCrojO4ljoUEj/nkUIVjvlKOLjZY4AA=="
-}

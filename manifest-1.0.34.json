@@ -1,9 +1,0 @@
-{
-  "version": "1.0.34",
-  "minNative": 4,
-  "url": "https://raw.githubusercontent.com/swagdon1021/tutorshelf-updates/main/tutorshelf-web-1.0.34.zip",
-  "sha256": "3179f43293eb352a84857fae3fbf9d3b4e0399bcb28983efd8b74830f7a5b743",
-  "notes": "Class and attendance alerts at both lead times, one reminders switch, Stop on the alert itself. Student Home schedules its alerts on first open.",
-  "size": 13315703,
-  "sig": "TUSmH3H44DzFNSBrpNDhZlHoq1eRx0C/D8fClV/YkSto52QPywI39+4lotNwemdnrm4S27o0KvKu6eT/eiCTDg=="
-}

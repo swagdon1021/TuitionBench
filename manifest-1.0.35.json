@@ -1,9 +1,0 @@
-{
-  "version": "1.0.35",
-  "minNative": 4,
-  "url": "https://raw.githubusercontent.com/swagdon1021/tutorshelf-updates/main/tutorshelf-web-1.0.35.zip",
-  "sha256": "db24d1343152ce3d596e67269fd24948b6de29a30894a5351b88def7af81b354",
-  "notes": "Sign-in now restores the centre this account owns from the server, so a reinstall no longer asks an owner to create it again. Update offer only when a build is strictly newer.",
-  "size": 13316356,
-  "sig": "VQ1g94QNZQSRZGg9rZ75Te7Bjt4R94UbflbudS/1FyOZYP16sysSkTZKDozwNlGiLXQiyNymxj9KtUskMlfADw=="
-}

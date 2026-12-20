@@ -1,9 +1,0 @@
-{
-  "version": "1.0.41",
-  "minNative": 4,
-  "url": "https://raw.githubusercontent.com/swagdon1021/tutorshelf-updates/main/tutorshelf-web-1.0.41.zip",
-  "sha256": "122a92c66dbdac165eaa9a5a6b454ab811e9a546401360599c257edbb8ca06f0",
-  "notes": "Back button fixes, class reminders now update the moment you change a class or timetable, an optional 5:00 AM reminder, and quieter student reminders.",
-  "size": 13341149,
-  "sig": "OE9IdS8m5FXxxrnIDs9ro7zIJeuwJ1VPaxIRNUicKXfqwuKWb12gizwKPp5Xc72I47o667GF0FrG1zC8CEB3Bg=="
-}

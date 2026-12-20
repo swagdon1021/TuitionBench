@@ -1,9 +1,0 @@
-{
-  "version": "1.0.42",
-  "minNative": 4,
-  "url": "https://raw.githubusercontent.com/swagdon1021/tutorshelf-updates/main/tutorshelf-web-1.0.42.zip",
-  "sha256": "cc68caf2188365bfc1c6e7689b9c0c4fbd20ddecdab404b36e19bad3e283c18d",
-  "notes": "Chat shows the class in the header, chats list newest first, and ticks count only your own class. Reminders clear when you switch account.",
-  "size": 13342089,
-  "sig": "d77u2tcK4mOP1k3tHpKaVXraaTKMo9vRC4hlSFYPMM0N6oeT3XZ63kk7hu+U128LbhUdogm1HSJJKYmfVgUkDQ=="
-}

@@ -1,9 +1,0 @@
-{
-  "version": "1.0.18",
-  "minNative": 3,
-  "url": "https://github.com/swagdon1021/tutorshelf-updates/releases/download/v1.0.18/1-tutorshelf-web-1.0.18.zip",
-  "sha256": "65a1244298a4a7f19cf6aef6dbe0e4fa0cc13f758c252bffd26d91bd9dd21a06",
-  "notes": "Photo zoom with pinch, double tap and drag. Tapping a file no longer opens the Share sheet. A single tap on a message does not open the menu, only a long press does. Bigger back arrow. Bottom of screens no longer cut off. Reminder rows have proper spacing. Easier to read labels in dark mode.",
-  "size": 13250867,
-  "sig": "XU0kUshE4Rl9Z6rdO5ECKRBIiHUsoZCafVglADseQoVu2xBBzswUskRy7Cqo9xzVt+U45mYgYHJZMKZVkwaCBg=="
-}

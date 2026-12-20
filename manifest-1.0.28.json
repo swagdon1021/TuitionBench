@@ -1,9 +1,0 @@
-{
-  "version": "1.0.28",
-  "minNative": 4,
-  "url": "https://raw.githubusercontent.com/swagdon1021/tutorshelf-updates/main/tutorshelf-web-1.0.28.zip",
-  "sha256": "a05b314261835c9f0152d5afecfd81789fb509377265874964129531b8264f48",
-  "notes": "App files only, your installed app does not change. Fixes a screen redraw when new data arrives, shows the real version in Logged-in devices, and removes two old version labels.",
-  "size": 13309304,
-  "sig": "WCElyTSr+ulSX9s7S/yW8F7F6NQYvVxj81gO4v3Y7AgE+pIR3iMnyEWHxaKcP2SxS9uznsk7iXqy2rzA+ZWYCg=="
-}

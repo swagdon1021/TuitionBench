@@ -1,9 +1,0 @@
-{
-  "version": "1.0.32",
-  "minNative": 4,
-  "url": "https://raw.githubusercontent.com/swagdon1021/tutorshelf-updates/main/tutorshelf-web-1.0.32.zip",
-  "sha256": "9d1610ea18430cdc304810541654c4494a6df13da0777dbc5df1633ba1939a16",
-  "notes": "Reminders: 30 minutes and 10 minutes before each class. The attendance prompt now comes just after the class ends, using the class's own length. Reminders fire on time when the phone is idle.",
-  "size": 13314822,
-  "sig": "ATWzb+wGydI9DdJ5A6H6czRzUHYj3/WYFSo9mIfji0p9KL8oBperRXbnvZD0l3JZoEJGOpt4LEUUDm1MsmUZCQ=="
-}

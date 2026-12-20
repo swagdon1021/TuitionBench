@@ -1,9 +1,0 @@
-{
-  "version": "1.0.39",
-  "minNative": 4,
-  "url": "https://raw.githubusercontent.com/swagdon1021/tutorshelf-updates/main/tutorshelf-web-1.0.39.zip",
-  "sha256": "b14045f1421bc43d844814ac1416823066d5a053145da9324455857f75fcee6e",
-  "notes": "Update popup: every fresh app open offers a newer update again. Later hides it until the app is closed and reopened.",
-  "size": 13338608,
-  "sig": "p4qm+PEf831SaX/haxhUTK7y27hLik+1dbVFZtMQw4tOeSF7yvVwzoB3EP235A/cl/uugCRkDl2TCZ3rq2aMCA=="
-}
