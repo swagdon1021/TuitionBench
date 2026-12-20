@@ -1,11 +1,12 @@
 {
-  "version": "1.0.16",
+  "version": "1.0.17",
   "minNative": 4,
-  "url": "https://github.com/swagdon1021/TuitionBench/releases/download/v1.0.0/tutorshelf-web-1.0.16.zip",
-  "sha256": "a2ec5f49dae78c77d676597cd2242b3081979d944c42ba69a5e573048c1350bb",
-  "notes": "The update screen now shows the real download on a slow line: percentage, MB done of total, speed and time taken, and it only reports a stall when nothing is arriving.",
-  "build": 93,
-  "size": 13791488,
-  "sig": "UP0hzwE+GWTExR9+eNp7md9F6IxpZlZYNPp7hnIVtLKQpy94EldnVPGGCaMY3qYmohANujRvJkFOEMDp/o4iBg==",
-  "sig2": "N1qdL4nQgZeFwId0EsPBhnUPme+ZTXRIPi73o0pJu9r3CQ9OLQ3hBpub8tUmeWWyZJPKZnFhVVco6yFj3ZO/DQ=="
+  "url": "https://tuitionbench.pages.dev/tutorshelf-web-1.0.17.zip",
+  "sha256": "eb04d8a981386c9ff90ea8b47d539a79a69309661a31d5f0eb44bf17d931be26",
+  "notes": "Updates download from our own site first, which is faster on a slow line, and fall back to GitHub if the site cannot deliver.",
+  "build": 94,
+  "url2": "https://github.com/swagdon1021/TuitionBench/releases/download/v1.0.0/tutorshelf-web-1.0.17.zip",
+  "size": 13791230,
+  "sig": "9BJ02vvjCoy0d/KpBqzi/ZoKUeLPT9MixUOa2zn1P7VDcZPGwSTSaLMM735o5bxuNYiX1ig3k4vrHoVoe+fzAA==",
+  "sig2": "5VbIsY2HO1LkVuD/l+Ei9FRxz0epxvBvNqcCfs357xaf1XuTcyISqMSfuT/ybDcuaq9pxZRHnuMwV+24y/h6CQ=="
 }
