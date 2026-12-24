@@ -1,12 +1,12 @@
 {
-  "version": "1.0.17",
+  "version": "1.0.18",
   "minNative": 4,
-  "url": "https://tuitionbench.pages.dev/tutorshelf-web-1.0.17.zip",
-  "sha256": "eb04d8a981386c9ff90ea8b47d539a79a69309661a31d5f0eb44bf17d931be26",
-  "notes": "Updates download from our own site first, which is faster on a slow line, and fall back to GitHub if the site cannot deliver.",
-  "build": 94,
-  "url2": "https://github.com/swagdon1021/TuitionBench/releases/download/v1.0.0/tutorshelf-web-1.0.17.zip",
-  "size": 13791230,
-  "sig": "9BJ02vvjCoy0d/KpBqzi/ZoKUeLPT9MixUOa2zn1P7VDcZPGwSTSaLMM735o5bxuNYiX1ig3k4vrHoVoe+fzAA==",
-  "sig2": "5VbIsY2HO1LkVuD/l+Ei9FRxz0epxvBvNqcCfs357xaf1XuTcyISqMSfuT/ybDcuaq9pxZRHnuMwV+24y/h6CQ=="
+  "url": "https://tuitionbench.pages.dev/tutorshelf-web-1.0.18.zip",
+  "sha256": "16170c3464460685e84a37761651776e8a443d2015d24aedb1017edafe93bb14",
+  "notes": "Skeleton loading rows on the chat, students and timetable screens, and a chat message that shows it failed with a Retry button instead of pretending it was sent.",
+  "build": 95,
+  "url2": "https://github.com/swagdon1021/TuitionBench/releases/download/v1.0.0/tutorshelf-web-1.0.18.zip",
+  "size": 13779810,
+  "sig": "lVwCnu//jt8fvFcjiqUZHTAibf5aWaShqflX3CCMabI5Dkh2UunpTWBfXkNz9GO0QqkjgQ7HJXsbo7mV2gSLBw==",
+  "sig2": "U57ylxPTTKzwt+Pz0S+1Jlx6quMBTNW1Y3n2GbVdXiStbhowjadAIZjsum5PgxyY2TVBorz8XOYxxx8KpU88Dw=="
 }
