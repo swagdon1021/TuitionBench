@@ -1,12 +1,12 @@
 {
-  "version": "1.0.19",
+  "version": "1.0.21",
   "minNative": 4,
-  "url": "https://tuitionbench.pages.dev/tutorshelf-web-1.0.19.zip",
-  "sha256": "35944624676774403a731ffb9ae4d481ad598b7e6f736d26c7f17063baf1ed53",
-  "notes": "Build 96: faster start, update from our own site first",
-  "build": 96,
-  "url2": "https://github.com/swagdon1021/TuitionBench/releases/download/v1.0.0/tutorshelf-web-1.0.19.zip",
-  "size": 13776482,
-  "sig": "+iDmqhZEu20v4G4+Yp5fumBMunf6wkZlvhts7G//gO7SmhNdSblVVfNJPZu9TZ1OLU9sF7hNbD6RlYYtBqdoDw==",
-  "sig2": "wHiHlNKjSy45sG9GrbS1CUMKhAH1cDWi3imBeSjyftDoxnr+bRMgnd3PpPfCtq1bI2YsoZYVy49Rp/1emp53CA=="
+  "url": "https://tuitionbench.pages.dev/tutorshelf-web-1.0.21.zip",
+  "sha256": "271d7d8e153c701dff75c2c49b2de17cbf612f6d7c8089a1dbc3dae91f7f1bf0",
+  "notes": "Build 98: steadier on slow internet, smaller photos and videos, one update prompt",
+  "build": 98,
+  "url2": "https://github.com/swagdon1021/TuitionBench/releases/download/v1.0.0/tutorshelf-web-1.0.21.zip",
+  "size": 13781914,
+  "sig": "WQWSMF+DZF8qyBxmW3NZdnLZZKUK3Yr1QS6Oh/s2BBHQkXuRsiLWocaLgqYOR2WY5NVr5PnuB/V4QMUkxc9mCw==",
+  "sig2": "4vzn7m77BF5ZXv2IFcxHHv2vkrMC0cugPWIUk9yXdMQUvru/10jLNbVm1XH3sUIpy9Wf5fRQM8m7/HqweiXRBA=="
 }
