@@ -3,10 +3,10 @@
   "minNative": 4,
   "url": "https://tuitionbench.pages.dev/tutorshelf-web-1.0.22.zip",
   "sha256": "6dcebb8a60da9578fcb39af9bb15747013bd87bb689ab200c640f33c547f2425",
-  "notes": "Ask sir to add me back in chat, security fixes, restore with email code",
+  "notes": "Chat: students can ask to be added back. Safer account restore. Security fixes.",
   "build": 99,
   "url2": "https://github.com/swagdon1021/TuitionBench/releases/download/v1.0.0/tutorshelf-web-1.0.22.zip",
   "size": 13783512,
-  "sig": "g2cI7snbeDAi8DoC5dmH9SMC0LocOpDp4eu0rMBb+EltZR0ZTUalgdlPreTa8sNWFdNN8VbVLkc9PJZctZhPCQ==",
-  "sig2": "mq2wwoPOUd91a8t6KCpi2HsABgJR//vEGYMY4lc+sbZWpKfjrZ8h+gHpU6H9rLFVJL8ufl0E9XMHC71X18xSBQ=="
+  "sig": "xYSRw8mnii0PtIjuEtmiTah3agdYoRjz617GfdBCbpcM5RtmCgnq4GzmL5np5H2SfwAynr5tx5/5jKPMmLzXCw==",
+  "sig2": "dcmM1qM0B8+UBlJH5TKgM/5CqUl3DGMdyHiPtplM1Yp99gxuUGc1+p6E/QZiilLB9oUYdNT9jum17Ifh2jk3Ag=="
 }
