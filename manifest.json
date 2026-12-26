@@ -1,12 +1,12 @@
 {
-  "version": "1.0.22",
+  "version": "1.0.25",
   "minNative": 4,
-  "url": "https://tuitionbench.pages.dev/tutorshelf-web-1.0.22.zip",
-  "sha256": "6dcebb8a60da9578fcb39af9bb15747013bd87bb689ab200c640f33c547f2425",
-  "notes": "Chat: students can ask to be added back. Safer account restore. Security fixes.",
-  "build": 99,
-  "url2": "https://github.com/swagdon1021/TuitionBench/releases/download/v1.0.0/tutorshelf-web-1.0.22.zip",
-  "size": 13783512,
-  "sig": "xYSRw8mnii0PtIjuEtmiTah3agdYoRjz617GfdBCbpcM5RtmCgnq4GzmL5np5H2SfwAynr5tx5/5jKPMmLzXCw==",
-  "sig2": "dcmM1qM0B8+UBlJH5TKgM/5CqUl3DGMdyHiPtplM1Yp99gxuUGc1+p6E/QZiilLB9oUYdNT9jum17Ifh2jk3Ag=="
+  "url": "https://tuitionbench.pages.dev/tutorshelf-web-1.0.25.zip",
+  "sha256": "7abce516b013fbefa4d616acdb04f9ffe8d0f3dcf386761c466b1c5dfe9360df",
+  "notes": "Notifications: one tap sets them up, and the phone's own settings steps open next. Same on every phone.",
+  "build": 102,
+  "url2": "https://github.com/swagdon1021/TuitionBench/releases/download/v1.0.0/tutorshelf-web-1.0.25.zip",
+  "size": 14109305,
+  "sig": "kqkfGpvuq4KFoQ9GIt+H9B/9ytxi2pPggXBT+NsZMHDzdsuS04CSY2kW4ddCO/2+BldbhtP4Mkq+ewxfSEUDAw==",
+  "sig2": "PG4CcRk9WXKotofg7O1/KAvNXLm0JFnnsGdzWiVB0PSPcX0EKimIkEcZ6GAYXca0QIPxS5/zuGlSIRMmHl6cAw=="
 }
