@@ -1,12 +1,12 @@
 {
-  "version": "1.0.30",
+  "version": "1.0.31",
   "minNative": 4,
-  "url": "https://tuitionbench.pages.dev/tutorshelf-web-1.0.30.zip",
-  "sha256": "aa3a71a865c70e5a0397063caf44c4201a2c546dd9c1ee452171921ea3001fc0",
-  "notes": "Centre preview shows the cover picture, the bio, the centre's own links, the head teacher's photo and detail, and the classes; no phone and no student anywhere. Photos now reach the server.",
-  "build": 107,
-  "url2": "https://github.com/swagdon1021/TuitionBench/releases/download/v1.0.0/tutorshelf-web-1.0.30.zip",
-  "size": 14117270,
-  "sig": "83Vyr+68GUl4JmHj1j3m/BeLm+gSUC9hg0UVgQUK29i+V02cB1sTvCpo10du7Dw5DLuUlYQ0EqkC0wYB2LG2AQ==",
-  "sig2": "6+6UwRpT2d6ezzxs9ajyy78OxXd8FLI3qZYviOzCPKBQYXMFr5SMs8ZNMQUV4jIjQE0o3jHFcKAFtQzZfWcvBw=="
+  "url": "https://tuitionbench.pages.dev/tutorshelf-web-1.0.31.zip",
+  "sha256": "7eea5967b8cada4efaa89dbdf19aae68c34806ec3ac37fef9346575cbaf22239",
+  "notes": "Message a centre from outside: write to the sir, he accepts, and you get a private thread. No phone number, no call. Everything already shipped is unchanged.",
+  "build": 108,
+  "url2": "https://github.com/swagdon1021/TuitionBench/releases/download/v1.0.0/tutorshelf-web-1.0.31.zip",
+  "size": 14148111,
+  "sig": "gtbSlciv6UkJpzr+qVVVLU8Y5uLYJ81sEjKArxitquSB/qb+DdvqGe1vOswhZsWEeaukqpcaD/u53nrA5GRBCA==",
+  "sig2": "96N6ziNihbUE0i2Cr3i0LT2DCxbXY64yIO7DO2Lz9HQjrS671RwNqolVCFgRHKcIPdk7ySWkID8ZuRK3rNw6Dw=="
 }
