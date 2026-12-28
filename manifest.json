@@ -1,12 +1,12 @@
 {
-  "version": "1.0.26",
+  "version": "1.0.27",
   "minNative": 4,
-  "url": "https://tuitionbench.pages.dev/tutorshelf-web-1.0.26.zip",
-  "sha256": "27060654066e296a405bf08e3942c7df22f87a8686603aa1960b66724e32b364",
-  "notes": "The opening animation is fixed: the centre photo now appears and glides to the top-left corner before Home loads.",
-  "build": 103,
-  "url2": "https://github.com/swagdon1021/TuitionBench/releases/download/v1.0.0/tutorshelf-web-1.0.26.zip",
-  "size": 14109104,
-  "sig": "nwbbRZ7phxX9edff49NymxXdaJBe3rD0fXkFodlhT4oQr132PyPGrs9CJKZSaA2NVXrfqF/xXYT4sW8/3zrBBw==",
-  "sig2": "9AUtJCKDjM25YM+LKElJ0r3dY0XdEe0SZeXeCFU1bCNBYppvvTLtBKF0bqZDbQloBegagyMLkpAvVx/HvLTgDA=="
+  "url": "https://github.com/swagdon1021/TuitionBench/releases/download/v1.0.27/tutorshelf-web-1.0.27.zip",
+  "sha256": "89867b2ca9e4b90ba2852d0a1f22eefd66d1b2b4d414b89df1a3df1d565d2766",
+  "notes": "Verified teacher mark, admin mark by phone, share page mark, student sign-in fix",
+  "build": 104,
+  "url2": "https://github.com/swagdon1021/TuitionBench/releases/download/v1.0.0/tutorshelf-web-1.0.27.zip",
+  "size": 14112292,
+  "sig": "wyzWldHsTlthEGqzYKQNVoS9jKGllX/mAaQ0h+RjJTVZDtKoWz25MQhWv1ZYsVC2nS22Ehj+Ck0xqe3ShEzrBw==",
+  "sig2": "YI0ToHxwSBWFNQr3jvdeO7MblqxZo44cLysSUyATS4KWsSATmbqOt2V/BTKPOwcGftAmGwjv0MEi7vFgsBbNCQ=="
 }
