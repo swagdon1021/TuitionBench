@@ -2,11 +2,11 @@
   "version": "1.0.26",
   "minNative": 4,
   "url": "https://tuitionbench.pages.dev/tutorshelf-web-1.0.26.zip",
-  "sha256": "1c6b85a8e5817ccff4cd4770533545267d36fb03d761d929691b850206b6035c",
+  "sha256": "27060654066e296a405bf08e3942c7df22f87a8686603aa1960b66724e32b364",
   "notes": "The opening animation is fixed: the centre photo now appears and glides to the top-left corner before Home loads.",
-  "build": 102,
+  "build": 103,
   "url2": "https://github.com/swagdon1021/TuitionBench/releases/download/v1.0.0/tutorshelf-web-1.0.26.zip",
   "size": 14109104,
-  "sig": "BhTRxquwa4nRGUglm1OtL+woeFS2HmvWfmvM0xgZIIvJocSUOqLiryhdvGFbQlrivz9HDMBHfg0RM2GUCzvfDw==",
-  "sig2": "AyHnRA9xpgTUTGHDVjaD1Evq+E7iTouwnaTUhYAyfeRaE664+T85+SJIviZkJnyi5Sd3dYlq419FUWKhUqG9CA=="
+  "sig": "nwbbRZ7phxX9edff49NymxXdaJBe3rD0fXkFodlhT4oQr132PyPGrs9CJKZSaA2NVXrfqF/xXYT4sW8/3zrBBw==",
+  "sig2": "9AUtJCKDjM25YM+LKElJ0r3dY0XdEe0SZeXeCFU1bCNBYppvvTLtBKF0bqZDbQloBegagyMLkpAvVx/HvLTgDA=="
 }
