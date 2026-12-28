@@ -1,12 +1,12 @@
 {
-  "version": "1.0.26",
+  "version": "1.0.25",
   "minNative": 4,
-  "url": "https://tuitionbench.pages.dev/tutorshelf-web-1.0.26.zip",
-  "sha256": "1c6b85a8e5817ccff4cd4770533545267d36fb03d761d929691b850206b6035c",
-  "notes": "The opening animation is fixed: the centre photo now appears and glides to the top-left corner before Home loads.",
+  "url": "https://tuitionbench.pages.dev/tutorshelf-web-1.0.25.zip",
+  "sha256": "7abce516b013fbefa4d616acdb04f9ffe8d0f3dcf386761c466b1c5dfe9360df",
+  "notes": "Notifications: one tap sets them up, and the phone's own settings steps open next. Same on every phone.",
   "build": 102,
-  "url2": "https://github.com/swagdon1021/TuitionBench/releases/download/v1.0.0/tutorshelf-web-1.0.26.zip",
-  "size": 14109104,
-  "sig": "L1t3oNwKS0hphdUL6Q4e733LCEFfUlrJx817j4Ivo+s1aVhABNp70gPmk5CJA+41y3Dcv9G0jdAPN3XiKQg0Bg==",
-  "sig2": "EvMIntVI24KBf3xSnSKn3f0PjE3uW7N+AxMULrK8OmaQRM8i8F+8CID0BSY2fNCx2OTdcZ2098ti6kHymZizAg=="
+  "url2": "https://github.com/swagdon1021/TuitionBench/releases/download/v1.0.0/tutorshelf-web-1.0.25.zip",
+  "size": 14109305,
+  "sig": "kqkfGpvuq4KFoQ9GIt+H9B/9ytxi2pPggXBT+NsZMHDzdsuS04CSY2kW4ddCO/2+BldbhtP4Mkq+ewxfSEUDAw==",
+  "sig2": "PG4CcRk9WXKotofg7O1/KAvNXLm0JFnnsGdzWiVB0PSPcX0EKimIkEcZ6GAYXca0QIPxS5/zuGlSIRMmHl6cAw=="
 }
