@@ -15,7 +15,7 @@ Android 7.0 and newer · APK, about 19 MB · not on the Play Store
 
 ## What's inside
 
-- **Attendance that closes in one tap.** Mark Present or Absent for the whole batch, then Save once. If someone is absent, you can tell their parent from the same screen.
+- **Attendance marked in one tap.** Mark Present or Absent for the whole batch, then Save once. If someone is absent, you can tell their parent from the same screen.
 - **Fees, dues and receipts.** Set the monthly fee for a class or a single subject, see who has paid and who is due, and send a receipt from the same list.
 - **Batches and the week's timetable.** Real class times on a weekly timetable, with a warning before you put two classes in the same slot.
 - **Exams and marks.** Enter marks once. Each student gets a progress graph, and you get a report you can share with parents.
