@@ -1,12 +1,12 @@
 {
-  "version": "1.0.32",
+  "version": "1.0.33",
   "minNative": 4,
-  "url": "https://tuitionbench.pages.dev/tutorshelf-web-1.0.32.zip",
-  "sha256": "059f1e8331b33b67e9d5776db5a0668763446982e616eb359529f397fc35d048",
-  "notes": "A sir can let a declined person ask again. Messages from outside are tied to the centre and capped.",
-  "build": 109,
-  "url2": "https://github.com/swagdon1021/TuitionBench/releases/download/v1.0.0/tutorshelf-web-1.0.32.zip",
-  "size": 14148005,
-  "sig": "zlklf6HqvL6Izca3D3BX/oSNOza+JLxREDpF/VLtROUxkce0owhb1UVEmvmP87FaMqZ18Y7tvC7gi5M1rDOqBA==",
-  "sig2": "QU3YMOL58Xseg4eoxN3vNpgLueccU6S6nLSuiIwJVBbqlck6XbqN7YpoU9IYVlW/SRLF9gJAQyFJVvWP1cI7BA=="
+  "url": "https://tuitionbench.pages.dev/tutorshelf-web-1.0.33.zip",
+  "sha256": "ec79764e26fae9e00621ba148a40d072f7b1ba935675db04c1427fbe4686849e",
+  "notes": "Save & continue: the setup answers stay when the app is closed or he logs out, and a wrong role tab no longer blocks the account.",
+  "build": 111,
+  "url2": "https://github.com/swagdon1021/TuitionBench/releases/download/v1.0.0/tutorshelf-web-1.0.33.zip",
+  "size": 14113268,
+  "sig": "JA7gWw5qMTEPOWA4isoqX+Y5rcbcbjLDh+03GfRsrKZ0uhuQXa/WRSXiSekO8sSdgY86rGNGoZ6oDnUSdgQfCw==",
+  "sig2": "o0TtroUMs3Hu8Zqrdb/qcXL2qX+vXF6w0ctwpcg02BJRF9LlIdkJG2tPVtFT0aCS5nrOiEhHfoJml8q/cTI8BQ=="
 }
